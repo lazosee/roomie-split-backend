@@ -1,0 +1,14 @@
+### Test sync API
+POST http://127.0.0.1:8787/api/sync
+Content-Type: application/json
+
+{ "mutations": [{
+        "id": "324354y65u76i7o8p9",
+        "action": "CREATE_EXPENSE",
+        "payload": {
+            "id": "324354y65u76i7o8p9",
+            "house_id": "32456789uioghvj",
+            "updated_at": 1234546767
+        }
+    }]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "roomie-split-backend",
+  "version": "1.0.0",
+  "description": "A backend for the RoomieSplit App",
+  "keywords": [
+    "RoomiSplit",
+    "Backend",
+    "Hono",
+    "Cloudflare"
+  ],
+  "homepage": "https://github.com/lazosee/roomie-split-backend#readme",
+  "bugs": {
+    "url": "https://github.com/lazosee/roomie-split-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lazosee/roomie-split-backend.git"
+  },
+  "license": "ISC",
+  "author": "Lazaro Osee <oseelazaro@gmail.com> (https://lazosee.github.io)",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "cf-typegen": "wrangler types",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.110.0"
+  },
+  "dependencies": {
+    "hono": "^4.12.30"
+  }
+}

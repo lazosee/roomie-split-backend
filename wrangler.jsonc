@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "roomie-split-backend",
+  "compatibility_flags": ["nodejs_compat"],
+  "compatibility_date": "2026-07-13",
+  "main": "src/index.ts",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "www-database",
+      "database_id": "e4d201e5-9427-4c5b-9867-95dd83dfa006",
+      "migrations_dir": "migrations",
+    },
+  ],
+}
